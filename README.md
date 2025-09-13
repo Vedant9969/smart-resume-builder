@@ -18,7 +18,12 @@ A modern, responsive web application built with PHP that allows users to create 
 
 ### Demo Credentials
 - **Email**: `demo@smartresume.com`
-- **Password**: `demo123`
+- **Password**: `password`
+
+### Quick Setup
+1. Clone the repository
+2. Run `php setup.php` to set up the database
+3. Access `http://localhost/smart-resume-builder/login.php`
 
 ### Demo Features
 1. **Registration** - Create a new account with validation
@@ -173,6 +178,41 @@ $db = "resume_builder";
 - **Efficient Queries** - Optimized database queries
 - **Caching** - Browser caching for static assets
 - **Responsive Images** - Optimized image loading
+
+## 🚀 GitHub Setup
+
+### Initial Setup
+```bash
+# Clone the repository
+git clone https://github.com/yourusername/smart-resume-builder.git
+cd smart-resume-builder
+
+# Add remote origin (replace with your GitHub URL)
+git remote add origin https://github.com/yourusername/smart-resume-builder.git
+
+# Push to GitHub
+git branch -M main
+git push -u origin main
+```
+
+### Adding to Existing GitHub Repository
+```bash
+# Initialize git (if not already done)
+git init
+
+# Add all files
+git add .
+
+# Commit changes
+git commit -m "Initial commit: Smart Resume Builder"
+
+# Add remote repository
+git remote add origin https://github.com/yourusername/smart-resume-builder.git
+
+# Push to GitHub
+git branch -M main
+git push -u origin main
+```
 
 ## 🤝 Contributing
 
