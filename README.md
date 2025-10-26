@@ -43,7 +43,7 @@ A modern, responsive web application built with PHP that allows users to create 
 *User-friendly registration form with real-time validation*
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png  dashboard1.png)
+![Dashboard](screenshots/dashboard.png)
 *Comprehensive dashboard with resume creation form and history*
 
 ### PDF Resume
