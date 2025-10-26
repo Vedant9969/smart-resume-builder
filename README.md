@@ -179,39 +179,7 @@ $db = "resume_builder";
 - **Caching** - Browser caching for static assets
 - **Responsive Images** - Optimized image loading
 
-## 🚀 GitHub Setup
 
-### Initial Setup
-```bash
-# Clone the repository
-git clone https://github.com/yourusername/smart-resume-builder.git
-cd smart-resume-builder
-
-# Add remote origin (replace with your GitHub URL)
-git remote add origin https://github.com/yourusername/smart-resume-builder.git
-
-# Push to GitHub
-git branch -M main
-git push -u origin main
-```
-
-### Adding to Existing GitHub Repository
-```bash
-# Initialize git (if not already done)
-git init
-
-# Add all files
-git add .
-
-# Commit changes
-git commit -m "Initial commit: Smart Resume Builder"
-
-# Add remote repository
-git remote add origin https://github.com/yourusername/smart-resume-builder.git
-
-# Push to GitHub
-git branch -M main
-git push -u origin main
 ```
 
 ## 🤝 Contributing
@@ -228,9 +196,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👨‍💻 Author
 
-**Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Email: your.email@example.com
+**Vedant Maindarge**
+- GitHub: [@Vedant@9969](https://github.com/Vedant@9969)
+- Email: vedantmaindarge99699@gmail.com
 
 ## 🙏 Acknowledgments
 
@@ -238,12 +206,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [Font Awesome](https://fontawesome.com/) - Icons
 - [Google Fonts](https://fonts.google.com/) - Typography
 
-## 📊 Project Stats
-
-![GitHub stars](https://img.shields.io/github/stars/yourusername/smart-resume-builder)
-![GitHub forks](https://img.shields.io/github/forks/yourusername/smart-resume-builder)
-![GitHub issues](https://img.shields.io/github/issues/yourusername/smart-resume-builder)
-![GitHub pull requests](https://img.shields.io/github/issues-pr/yourusername/smart-resume-builder)
 
 ---
 
